@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: pink;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+      }
+
+      .container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin: 0 10em;
+        background: greenyellow;
+      }
+
+      header,
+      footer {
+        background: grey;
+        height: 100px;
+      }
+
+      main {
+        background: grey;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .main-top,
+      .main-bottom {
+        height: 1em;
+        background: greenyellow;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>Header</header>
+      <main>
+        <div class="main-top"></div>
+        <div class="main-bottom"></div>
+      </main>
+      <footer>Footer</footer>
+    </div>
+  </body>
+</html>
